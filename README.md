@@ -39,6 +39,22 @@ The migration was performed using custom Python automation to transform a dynami
 - **CSS Path Resolution**: Fixed protocol-relative URLs (e.g., `//domain/path`) within CSS files and resolved relative font paths to ensure reliability.
 - **Responsive Image Fixes**: Stripped `data-srcset` and `data-sizes` attributes to force the browser to use the high-quality local copies.
 
+## 🐳 Docker Deployment
+
+This project includes a `Dockerfile` for easy deployment with Coolify or any other container platform.
+
+### Build and Run Locally
+
+1. Build the image:
+   ```bash
+   docker build -t unmutenow-static .
+   ```
+2. Run the container:
+   ```bash
+   docker run -p 8080:80 unmutenow-static
+   ```
+3. Open `http://localhost:8080`.
+
 ## ⚠️ Known Limitations
 
 - **Embedded Videos**: Video embeds (SproutVideo) are currently showing as unavailable. This is likely due to host-based restrictions on the video platform.
