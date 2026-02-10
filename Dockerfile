@@ -1,6 +1,9 @@
 # Use a lightweight Nginx image
 FROM nginx:alpine
 
+# Copy custom Nginx configuration
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+
 # Copy the static website files to the Nginx document root
 COPY public /usr/share/nginx/html
 
