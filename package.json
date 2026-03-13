@@ -1,0 +1,18 @@
+{
+  "name": "website-unmutenow",
+  "version": "1.0.0",
+  "description": "This project contains a static version of the [unmutenow.org](https://unmutenow.org/) website, migrated from WordPress. It includes all necessary assets (HTML, CSS, JS, images, and fonts) served locally to ensure long-term preservation and fast, serverless hosting.",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
