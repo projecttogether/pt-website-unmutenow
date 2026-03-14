@@ -37,7 +37,7 @@
 
 <!-- Missing Google Analytics ID or Analytics Integration disabled -->
 <noscript><style>.[data-src]{display:none !important;}</style></noscript></link></meta></head>
-<body class="home wp-singular page-template-default page page-id-2936 wp-theme-manon wp-child-theme-Unmute-now-Theme manon-core-2.1.3 unmute now theme-child-ver-1.0 manon-ver-1.9 edgtf-theme-cursor edgtf-svg-loading-fx edgtf-buttons-leftalign edgtf-smooth-page-transitions edgtf-smooth-page-transitions-fadeout edgtf-grid-1300 edgtf-empty-google-api edgtf-wide-dropdown-menu-content-in-grid edgtf-fixed-on-scroll edgtf-dropdown-animate-height edgtf-header-standard edgtf-menu-area-shadow-disable edgtf-menu-area-in-grid-shadow-disable edgtf-menu-area-border-disable edgtf-menu-area-in-grid-border-disable edgtf-logo-area-border-disable edgtf-logo-area-in-grid-border-disable edgtf-header-vertical-shadow-disable edgtf-header-vertical-border-disable edgtf-side-menu-slide-from-right edgtf-default-mobile-header edgtf-sticky-up-mobile-header edgtf-fullscreen-search edgtf-search-fade elementor-default elementor-kit-1 elementor-page elementor-page-2936" itemscope="" itemtype="https://schema.org/WebPage">
+<body class="home wp-singular page-template-default page page-id-2936 wp-theme-manon wp-child-theme-Unmute-now-Theme manon-core-2.1.3 unmute now theme-child-ver-1.0 manon-ver-1.9 edgtf-svg-loading-fx edgtf-buttons-leftalign edgtf-smooth-page-transitions edgtf-smooth-page-transitions-fadeout edgtf-grid-1300 edgtf-empty-google-api edgtf-wide-dropdown-menu-content-in-grid edgtf-fixed-on-scroll edgtf-dropdown-animate-height edgtf-header-standard edgtf-menu-area-shadow-disable edgtf-menu-area-in-grid-shadow-disable edgtf-menu-area-border-disable edgtf-menu-area-in-grid-border-disable edgtf-logo-area-border-disable edgtf-logo-area-in-grid-border-disable edgtf-header-vertical-shadow-disable edgtf-header-vertical-border-disable edgtf-side-menu-slide-from-right edgtf-default-mobile-header edgtf-sticky-up-mobile-header edgtf-fullscreen-search edgtf-search-fade elementor-default elementor-kit-1 elementor-page elementor-page-2936" itemscope="" itemtype="https://schema.org/WebPage">
 <section class="edgtf-side-menu">
 <a class="edgtf-close-side-menu edgtf-close-side-menu-svg-path" href="#">
 <span class="edgtf-sm-close-label">Close</span>
@@ -170,7 +170,110 @@
 <div class="edgtf-container-inner clearfix">
 <div class="edgtf-grid-row edgtf-grid-large-gutter">
 <div class="edgtf-page-content-holder edgtf-grid-col-12">
-<div class="elementor">		<div data-elementor-type="wp-page" data-elementor-id="1548" class="elementor elementor-1548">
+            <style>
+            /* Modern Mobile-First CSS Grid for Elementor Cards */
+            .elementor-section.elementor-top-section {
+                padding-top: 2rem !important;
+                padding-bottom: 4rem !important;
+            }
+            .elementor-container.elementor-column-gap-default {
+                display: grid !important;
+                grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)) !important;
+                gap: 2.5rem !important;
+                width: 100% !important;
+                max-width: 1400px !important;
+                margin: 0 auto !important;
+            }
+            /* Reset the fixed percentage columns so the grid takes over */
+            .elementor-column.elementor-col-50,
+            .elementor-column.elementor-col-33,
+            .elementor-column.elementor-col-100 {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            .elementor-widget-wrap {
+                display: flex !important;
+                flex-direction: column !important;
+                height: 100% !important;
+                background: #fbfbfb !important;
+                border-radius: 16px !important;
+                padding: 2rem !important;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.03) !important;
+                transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+            }
+            .elementor-widget-wrap:hover {
+                transform: translateY(-8px) !important;
+                box-shadow: 0 12px 30px rgba(0,0,0,0.08) !important;
+            }
+            .elementor-image-box-wrapper {
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center !important;
+                flex-grow: 1 !important;
+            }
+            .elementor-image-box-img {
+                margin-bottom: 1.5rem !important;
+            }
+            .elementor-image-box-img img {
+                border-radius: 50% !important;
+                width: 140px !important;
+                height: 140px !important;
+                object-fit: cover !important;
+                border: 3px solid #fff !important;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.05) !important;
+            }
+            .elementor-image-box-title,
+            .elementor-image-box-title a {
+                font-size: 1.4rem !important;
+                font-weight: 700 !important;
+                margin-bottom: 1rem !important;
+                color: #111 !important;
+                text-decoration: none !important;
+            }
+            .elementor-image-box-description {
+                font-size: 1rem !important;
+                line-height: 1.6 !important;
+                color: #555 !important;
+                flex-grow: 1 !important;
+            }
+            /* Style the social icons dynamically */
+            .elementor-inner-section {
+                margin-top: auto !important;
+                padding-top: 1.5rem !important;
+                border-top: 1px solid #eaeaea !important;
+                width: 100% !important;
+            }
+            .elementor-inner-section .elementor-container {
+                display: flex !important;
+                flex-direction: row !important;
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 1rem !important;
+            }
+            .elementor-inner-column {
+                width: auto !important;
+            }
+            .elementor-widget-icon a,
+            .edgtf-iwt-title-text {
+                color: #333 !important;
+                transition: color 0.2s !important;
+            }
+            .elementor-widget-icon a:hover,
+            .edgtf-iwt-title-text:hover {
+                color: #ff3366 !important;
+            }
+            .edgtf-icon-shortcode {
+                display: none !important; /* Hide weird icon shortcodes */
+            }
+            </style>
+            
+<div class="elementor" style="margin-top: 100px;">
+            <section class="hero-header-override" style="min-height: 40vh; padding-top: 20vh; padding-bottom: 5vh; background-color: #ffffff; width: 100%; text-align: center;">
+                <h1 style="font-size: clamp(36px, 5vw, 60px); font-weight: 500; font-family: inherit;">JURY</h1>
+            </section>
+            		<div data-elementor-type="wp-page" data-elementor-id="1548" class="elementor elementor-1548">
 						<section class="elementor-section elementor-top-section elementor-element elementor-element-c96d287 elementor-section-boxed elementor-section-height-default elementor-section-height-default edgtf-parallax-row-no edgtf-content-aligment-left edgtf-row-grid-no edgtf-disabled-bg-image-bellow-no" data-id="c96d287" data-element_type="section" data-e-type="section">
 						<div class="elementor-container elementor-column-gap-default">
 					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-14743a4" data-id="14743a4" data-element_type="column" data-e-type="column">
