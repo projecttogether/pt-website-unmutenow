@@ -103,7 +103,7 @@
 <div class="edgtf-position-left"><!--
 --><div class="edgtf-position-left-inner">
 <div class="edgtf-logo-wrapper">
-<a href="index.html" itemprop="url" style="height: 70px;">
+<a href="/" itemprop="url" style="height: 70px;">
 <img alt="logo" class="edgtf-normal-logo " data-eio-rheight="140" data-eio-rwidth="266" decoding="async" height="140" itemprop="image" loading="lazy" src="images/logo_black_2x.png" width="266"/><noscript><img alt="logo" class="edgtf-normal-logo" data-eio="l" height="140" itemprop="image" loading="lazy" src="images/logo_black_2x.png" width="266"/></noscript>
 <img alt="dark logo" class="edgtf-dark-logo " data-eio-rheight="140" data-eio-rwidth="266" decoding="async" height="140" itemprop="image" loading="lazy" src="images/logo_black_2x.png" width="266"/><noscript><img alt="dark logo" class="edgtf-dark-logo" data-eio="l" height="140" itemprop="image" loading="lazy" src="images/logo_black_2x.png" width="266"/></noscript> <img alt="light logo" class="edgtf-light-logo " data-eio-rheight="140" data-eio-rwidth="266" decoding="async" height="140" itemprop="image" loading="lazy" src="images/logo_white_2x.png" width="266"/><noscript><img alt="light logo" class="edgtf-light-logo" data-eio="l" height="140" itemprop="image" loading="lazy" src="images/logo_white_2x.png" width="266"/></noscript> </a>
 </div>
@@ -431,29 +431,7 @@
 <div class="elementor-widget-container">
 <p>Die App +me ist ein neues politisches Medium, welches die Direktkommunikation zwischen jungen Menschen und Parteien vereinfachen und etablieren möchte. Die am häufigsten gestellten Fragen werden innerhalb von 24 Stunden in einem Messenger Format von allen demokratischen Parteien beantwortet.</p> </div>
 </div>
-<div class="elementor-element elementor-element-7d8579a elementor-widget__width-auto elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="7d8579a" data-widget_type="image.default">
-<div class="elementor-widget-container">
-<a href="https://play.google.com/store/apps/details?id=de.wtfeg.plusme&amp;hl=en_GB&amp;gl=US" target="_blank">
-<img alt="Im Google Play Store herunterladen" class="attachment-large size-large wp-image-3098 " data-eio-rheight="79" data-eio-rwidth="204" decoding="async" height="79" loading="lazy" src="images/googleplay.webp" width="204"/><noscript><img alt="Im Google Play Store herunterladen" class="attachment-large size-large wp-image-3098" data-eio="l" decoding="async" height="79" loading="lazy" src="images/googleplay.webp" width="204"/></noscript> </a>
-</div>
-</div>
-<div class="elementor-element elementor-element-8bcfdf0 elementor-widget__width-auto elementor-widget-mobile__width-inherit elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="8bcfdf0" data-widget_type="image.default">
-<div class="elementor-widget-container">
-<a href="https://apps.apple.com/us/app/me/id1581468844" target="_blank">
-<img alt="" class="attachment-large size-large wp-image-3099 " data-eio-rheight="50" data-eio-rwidth="169" decoding="async" height="50" loading="lazy" src="images/appstore.webp" width="169"/><noscript><img alt="" class="attachment-large size-large wp-image-3099" data-eio="l" decoding="async" height="50" loading="lazy" src="images/appstore.webp" width="169"/></noscript> </a>
-</div>
-</div>
-<div class="elementor-element elementor-element-f0a33c7 elementor-align-center elementor-widget__width-auto elementor-widget-mobile__width-inherit elementor-widget elementor-widget-button" data-e-type="widget" data-element_type="widget" data-id="f0a33c7" data-widget_type="button.default">
-<div class="elementor-widget-container">
-<div class="elementor-button-wrapper">
-<a class="elementor-button elementor-button-link elementor-size-sm" href="https://www.plus-me.de/" target="_blank">
-<span class="elementor-button-content-wrapper">
-<span class="elementor-button-text">WEBSITE</span>
-</span>
-</a>
-</div>
-</div>
-</div>
+
 <div class="elementor-element elementor-element-1b295a3 elementor-absolute elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="1b295a3" data-settings='{"_position":"absolute"}' data-widget_type="image.default">
 <div class="elementor-widget-container">
 <img alt="Screenshot der App Plus Me" class="attachment-large size-large wp-image-3094 " data-eio-rheight="530" data-eio-rwidth="256" decoding="async" height="530" loading="lazy" src="images/plusmee_screenshot.webp" width="256"/><noscript><img alt="Screenshot der App Plus Me" class="attachment-large size-large wp-image-3094" data-eio="l" decoding="async" height="530" loading="lazy" sizes="(max-width: 256px) 100vw, 256px" src="images/plusmee_screenshot.webp" width="256"/></noscript> </div>
@@ -685,6 +663,32 @@
 <div class="elementor-widget-container">
 <h4 class="elementor-heading-title elementor-size-default">unsere Partner:innen</h4> </div>
 </div>
+<style>
+/* Override Elementor Swiper for static site */
+.elementor-image-carousel.swiper-wrapper {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 40px !important;
+    transform: none !important;
+    width: 100% !important;
+}
+.swiper-slide {
+    width: auto !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+.swiper-slide-inner img {
+    max-height: 80px !important;
+    width: auto !important;
+    max-width: 200px !important;
+    object-fit: contain !important;
+}
+.elementor-swiper-button, .swiper-pagination {
+    display: none !important;
+}
+</style>
 <div class="elementor-element elementor-element-69204d6 elementor-arrows-position-inside elementor-pagination-position-outside elementor-widget elementor-widget-image-carousel" data-e-type="widget" data-element_type="widget" data-id="69204d6" data-settings='{"slides_to_show":"5","autoplay_speed":1000,"navigation":"both","autoplay":"yes","pause_on_hover":"yes","pause_on_interaction":"yes","infinite":"yes","speed":500,"image_spacing_custom":{"unit":"px","size":20,"sizes":[]},"image_spacing_custom_tablet":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_mobile":{"unit":"px","size":"","sizes":[]}}' data-widget_type="image-carousel.default">
 <div class="elementor-widget-container">
 <div aria-label="Bild Karussell" aria-roledescription="carousel" class="elementor-image-carousel-wrapper swiper" dir="ltr" role="region">
